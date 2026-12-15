@@ -10,4 +10,3 @@ Small introduction:
 - ♂️ Gender: Male
 - ⚡ Fun fact: I love video games.
 -->
-HelloWorld(print)
